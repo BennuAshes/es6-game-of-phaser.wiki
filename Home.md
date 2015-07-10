@@ -1,9 +1,11 @@
 # es6-game-of-phaser
 
-This is a demo/shell for Phaser using ES6 classes/modules transpiled and package managed by JSPM. The "theme" is a simplified algorithm based on Conway's Game of Life, a cell proliferation simulation.
+## Overview
+
+This is a demo/shell for Phaser using ES6 classes/modules transpiled and package managed by JSPM. The "theme" is a simplified algorithm based on Conway's Game of Life, a cell proliferation simulation. The game is wrapped in a series of module components that are interchangeable (client, server, build process, and maybe you could count the "behavior" for the game itself as a separate component - which will need to be separated out).
 
 ### Client
-
+ES6 using JSPM to transpile (using babel, but this can easily be updated to traceur). Phaser, the javascript game engine, is used to demo basic cell proliferation. The game is broken into states which are ES6 classes inside ES6 modules which are loaded and transpiled by JSPM. However, if you wish to use another manager you can uncomment out the babel() line in the gulp file and tweak the index file accordingly.
 
 ### Server
 At it's core, a node/express server. Mongoose+node-restful are used to create a rapid REST API backend. The next step is to introduce websockets and some kind of multiplayer element to the simulation
@@ -47,3 +49,4 @@ If you have your own server you can run "gulp client" and serve files from dist/
 * figured out issues/bugs thing and put these there?
 * info on getting mongodb set up
 * do something with the User route?
+* separate out Game of Life AI behavior so it can be interchangeable
