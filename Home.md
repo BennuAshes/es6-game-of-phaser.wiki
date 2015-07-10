@@ -50,3 +50,4 @@ If you have your own server you can run "gulp client" and serve files from dist/
 * info on getting mongodb set up
 * do something with the User route?
 * separate out Game of Life AI behavior so it can be interchangeable
+* unit testing maybe? most of my desire to unit test was centered around AngularJS, so maybe node unit testing or if React becomes apart of the project there could be testing for that
