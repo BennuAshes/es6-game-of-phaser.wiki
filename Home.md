@@ -23,8 +23,6 @@ Any dead cell with exactly three live neighbours becomes a live cell, as if by r
 
 This version has three cells, "inert", "live", "evolved" - nothing moves and when a cell dies it is removed. This is not intentional, just what ended up working first in the initial phaser demo (before ES6, etc). I'd like this to evolve to a bigger thing, with AI and "personalities" that gravitate towards certain preferences (ie certain colors/shapes of target blocks, perhaps as a source of energy. Certain blocks provide certain energies, simulating glucose in brain and fat in the body (I'm not a neurologist, I'd welcome input here).  
 
-Eventually it would be nice to have some kind of UI for the fun of it - I have React in mind to try it out.  
-
 ## How to Use/Set up    
 
 build config:  
@@ -42,6 +40,9 @@ server config:
 This will copy client and server files to the dist folder (transpiling, jshint, etc) as needed and start gulp-live-server.  
 
 If you have your own server you can run "gulp client" and serve files from dist/client.  
+
+## UI - React?
+Eventually it would be nice to have some kind of UI for the fun of it - I have React in mind to try it out.  
 
 ## TODO:
 * the watches need corrected paths and uncommenting, the server reload doesn't actually work right now
