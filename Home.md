@@ -5,16 +5,16 @@ This is a demo/shell for Phaser using ES6 classes/modules transpiled and package
 There are several pieces that can be used in part or in whole. I'll show a few ways to use it. The way I personally build it this way:  
 
 build config:  
-[/home/themime/]: cd es6-game-of-phaser  
-[/home/themime/es6-game-of-phaser/]: npm install  
+\[/home/themime/\]: cd es6-game-of-phaser  
+\[/home/themime/es6-game-of-phaser/\]: npm install  
 client config:  
-[/home/themime/es6-game-of-phaser/]: cd dist/client  
-[/home/themime/es6-game-of-phaser/dist/client/]: jspm install  
+\[/home/themime/es6-game-of-phaser/\]: cd dist/client  
+\[/home/themime/es6-game-of-phaser/dist/client/\]: jspm install  
 server config:  
-[/home/themime/es6-game-of-phaser/dist/client/]: cd ../server  
-[/home/themime/es6-game-of-phaser/dist/server/]: npm install  
-[/home/themime/es6-game-of-phaser/dist/server/]: cd ../../  
-[/home/themime/es6-game-of-phaser/]: gulp  
+\[/home/themime/es6-game-of-phaser/dist/client/\]: cd ../server  
+\[/home/themime/es6-game-of-phaser/dist/server/\]: npm install  
+\[/home/themime/es6-game-of-phaser/dist/server/\]: cd ../../  
+\[/home/themime/es6-game-of-phaser/\]: gulp  
 
 This will copy client and server files to the dist folder (transpiling, jshint, etc) as needed and start gulp-live-server.  
 
