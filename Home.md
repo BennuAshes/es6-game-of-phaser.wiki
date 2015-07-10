@@ -1,8 +1,29 @@
 # es6-game-of-phaser
 
-This is a demo/shell for Phaser using ES6 classes/modules transpiled and package managed by JSPM. It also features Gulp to process files to a dist folder where node/express serves with gulp-live-server. JSPM transpiles automatically but the server does not use JSPM as per their suggestion.  Eventually it would be nice to have some kind of UI for the fun of it - I have React in mind to try it out.  
+This is a demo/shell for Phaser using ES6 classes/modules transpiled and package managed by JSPM. The "theme" is a simplified algorithm based on Conway's Game of Life, a cell proliferation simulation.
 
-There are several pieces that can be used in part or in whole. I'll show a few ways to use it. The way I personally build it this way:  
+### Client
+
+
+### Server
+At it's core, a node/express server. Mongoose+node-restful are used to create a rapid REST API backend. The next step is to introduce websockets and some kind of multiplayer element to the simulation
+
+### Build
+Gulp is used to process files to a dist folder where node/express serves with gulp-live-server. Since JSPM does not recommend itself for node servers yet, gulp is used with the babel module to convert the ES6 backend into a useuable node app.
+
+### Conway's Game of Life
+<https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life>
+
+"Any live cell with fewer than two live neighbours dies, as if caused by under-population.  
+Any live cell with two or three live neighbours lives on to the next generation.  
+Any live cell with more than three live neighbours dies, as if by overcrowding.  
+Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction."  
+
+This version has three cells, "inert", "live", "evolved" - nothing moves and when a cell dies it is removed. This is not intentional, just what ended up working first in the initial phaser demo (before ES6, etc). I'd like this to evolve to a bigger thing, with AI and "personalities" that gravitate towards certain preferences (ie certain colors/shapes of target blocks, perhaps as a source of energy. Certain blocks provide certain energies, simulating glucose in brain and fat in the body (I'm not a neurologist, I'd welcome input here).  
+
+Eventually it would be nice to have some kind of UI for the fun of it - I have React in mind to try it out.  
+
+## How to Use/Set up    
 
 build config:  
 \[/home/themime/\]: cd es6-game-of-phaser  
